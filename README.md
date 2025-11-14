@@ -1,3 +1,9 @@
+
+# Watch me build the AD Automation HERE:
+
+https://www.loom.com/share/63c58ba051024afba61316ddb40862b4
+
+
 # Automating Active Directory User Creation with PowerShell
 
 This lab demonstrates how to automate the creation of Active Directory (AD) users using a PowerShell script inside a Windows Server virtual machine. By the end of the lab, you will have a working script that creates a user with specified attributes and confirms successful creation.
@@ -115,6 +121,7 @@ You have successfully:
 - Confirmed user creation within Active Directory  
 
 Your automated user provisioning process is now working as expected.
+
 
 
 
